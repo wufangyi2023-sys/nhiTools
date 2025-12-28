@@ -1,0 +1,20 @@
+Package: nhiTools
+Type: Package
+Title: Tools for Loading and Cleaning NHI Excel Data
+Version: 0.1.0
+Author: Fang-Yi Wu
+Maintainer: Fang-Yi Wu <ant840328@gmail.com>
+Description: Utility functions for loading, cleaning, and restructuring
+    National Health Insurance (NHI) Excel data into tidy format.
+License: MIT
+Encoding: UTF-8
+LazyData: true
+Imports:
+    readxl,
+    tibble,
+    dplyr,
+    tidyr,
+    stringr,
+    magrittr
+RoxygenNote: 7.3.1
+
